@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TVBridge — Privacy Policy</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF862E'/%3E%3Cstop offset='55%25' stop-color='%23F65A1E'/%3E%3Cstop offset='100%25' stop-color='%23D93010'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='108' height='108' rx='26' fill='url(%23g)'/%3E%3Cg transform='translate(54,54) scale(1.06) translate(-54,-54)' fill='none'%3E%3Cpath d='M33,39.2 L33,30.5 A5.5,5.5 0 0,1 38.5,25 L79.5,25 A5.5,5.5 0 0,1 85,30.5 L85,57.5 A5.5,5.5 0 0,1 79.5,63 L49.5,63' stroke='%23FFF' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M56,63 L62,63 L62,69.6 L56,69.6 Z' fill='%23FFF'/%3E%3Cpath d='M48.5,70.4 L69.5,70.4' stroke='%23FFF' stroke-width='4.6' stroke-linecap='round'/%3E%3Cpath d='M41.5,66.5 L41.5,77.9 A4.6,4.6 0 0,1 36.9,82.5 L27.1,82.5 A4.6,4.6 0 0,1 22.5,77.9 L22.5,51.1 A4.6,4.6 0 0,1 27.1,46.5 L36,46.5' stroke='%23FFF' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M29.6,77 L34.4,77' stroke='%23FFF' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpath d='M29.8,70.6 C31.8,51.8 44.2,41.2 60,40.6 L57.8,34.4 L74,42.6 L58.8,52.2 L60.2,46.4 C47.4,47.4 38.2,56.2 34.8,71.2 C34.1,73.6 29.7,73.3 29.8,70.6 Z' fill='%23FFF' stroke='%23FFF' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --bg-glow: rgba(246, 90, 30, 0.12);
+      --surface: #131823;
+      --surface-hover: #1a2130;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #ff7a29;
+      --accent-strong: #f65a1e;
+      --accent-soft: rgba(246, 90, 30, 0.14);
+      --accent-border: rgba(255, 134, 46, 0.32);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f6f8fc;
+      --bg-glow: rgba(246, 90, 30, 0.08);
+      --surface: #ffffff;
+      --surface-hover: #f8fafc;
+      --border: rgba(15, 23, 42, 0.1);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #ea580c;
+      --accent-strong: #d93010;
+      --accent-soft: rgba(234, 88, 12, 0.09);
+      --accent-border: rgba(234, 88, 12, 0.28);
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    }
+
+    body {
+      background:
+        radial-gradient(680px 360px at 18% -60px, var(--bg-glow), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 28px 16px 72px;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #ff862e 0%, #f65a1e 55%, #d93010 100%);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 22px rgba(246, 90, 30, 0.34);
+      flex-shrink: 0;
+    }
+
+    .brand-icon svg {
+      width: 38px;
+      height: 38px;
+      display: block;
+    }
+
+    .brand-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lang-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .lang-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 38px 10px 14px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    html[dir="rtl"] .lang-select {
+      padding: 10px 14px 10px 38px;
+    }
+
+    .lang-select:hover,
+    .lang-select:focus {
+      border-color: var(--accent);
+    }
+
+    .lang-chevron {
+      position: absolute;
+      right: 12px;
+      pointer-events: none;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    html[dir="rtl"] .lang-chevron {
+      right: auto;
+      left: 12px;
+    }
+
+    .theme-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .page-heading {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      font-size: 1.16rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 10px 0 0 20px;
+      color: var(--muted);
+      font-size: 0.97rem;
+      font-weight: 500;
+    }
+
+    html[dir="rtl"] .card ul {
+      margin: 10px 20px 0 0;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .card strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .contact-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 500;
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 560px) {
+      .page-heading { font-size: 1.6rem; }
+      .card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 108 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(54,54) scale(1.12) translate(-54,-54)">
+              <path d="M33,39.2 L33,30.5 A5.5,5.5 0 0,1 38.5,25 L79.5,25 A5.5,5.5 0 0,1 85,30.5 L85,57.5 A5.5,5.5 0 0,1 79.5,63 L49.5,63" stroke="#FFFFFF" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M56,63 L62,63 L62,69.6 L56,69.6 Z" fill="#FFFFFF"/>
+              <path d="M48.5,70.4 L69.5,70.4" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round"/>
+              <path d="M41.5,66.5 L41.5,77.9 A4.6,4.6 0 0,1 36.9,82.5 L27.1,82.5 A4.6,4.6 0 0,1 22.5,77.9 L22.5,51.1 A4.6,4.6 0 0,1 27.1,46.5 L36.0,46.5" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M29.6,77.0 L34.4,77.0" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+              <path d="M29.8,70.6 C31.8,51.8 44.2,41.2 60.0,40.6 L57.8,34.4 L74.0,42.6 L58.8,52.2 L60.2,46.4 C47.4,47.4 38.2,56.2 34.8,71.2 C34.1,73.6 29.7,73.3 29.8,70.6 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">TVBridge</div>
+          <div class="brand-sub">com.tvbridge.cast • Android TV &amp; Google TV</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="lang-wrap">
+          <select id="langSelect" class="lang-select" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="tr">Türkçe</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="it">Italiano</option>
+            <option value="pt-BR">Português (Brasil)</option>
+            <option value="ru">Русский</option>
+            <option value="ar">العربية</option>
+            <option value="hi">हिन्दी</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="zh-CN">中文 (简体)</option>
+            <option value="pl">Polski</option>
+            <option value="nl">Nederlands</option>
+          </select>
+          <span class="lang-chevron" aria-hidden="true">▾</span>
+        </div>
+
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle theme" title="Toggle Dark / Light theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="hero-meta">
+      <h1 id="pageTitle" class="page-heading">Privacy Policy</h1>
+      <div id="updatedBadge" class="pill">Last Updated: November 30, 2026</div>
+    </div>
+
+    <main id="policyContent"></main>
+
+    <footer id="footerText">&copy; 2026 TVBridge • com.tvbridge.cast • mmmvural@gmail.com</footer>
+  </div>
+
+  <script>
+    const EMAIL = "mmmvural@gmail.com";
+    const EMAIL_LINK = `<a class="contact-link" href="mailto:${EMAIL}">${EMAIL}</a>`;
+
+    const POLICIES = {
+      "en": {
+        rtl: false,
+        title: "Privacy Policy",
+        updated: "Last Updated: November 30, 2026",
+        sections: [
+          {
+            h: "1. Summary: Zero External Servers, 100% Local Wi-Fi",
+            p: ["TVBridge connects your Android phone directly to your Android TV or Google TV device over your own local Wi-Fi network. TVBridge does not collect personal data, displays zero ads, includes no third-party analytics or tracking SDKs, and never uploads your files, media, or device information to external developer servers."]
+          },
+          {
+            h: "2. Data Stored Locally on Your Device",
+            p: ["All app data stays exclusively inside your phone's private app storage and never leaves your local network:"],
+            li: [
+              "<strong>Saved TV Profiles:</strong> Local LAN IP address, ADB port, and TV model name.",
+              "<strong>ADB RSA Key Pair:</strong> Generated locally on your phone to authenticate securely with your TV. Explicitly excluded from cloud backup and device-to-device transfer.",
+              "<strong>App Preferences:</strong> Selected language, dark/light theme choice, and local transfer history.",
+              "<strong>User-Selected Files & Media:</strong> APK packages, files, photos, videos, or music that you explicitly pick are sent or streamed strictly over your local Wi-Fi network to your TV."
+            ]
+          },
+          {
+            h: "3. Permissions & Purpose",
+            li: [
+              "<strong>Local Network & Wi-Fi State (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Used to discover your Android TV on your local LAN, connect via Wi-Fi ADB, and host a temporary local HTTP stream during Instant Media Cast. No Location permission is requested.",
+              "<strong>Foreground Data Sync & Notifications (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Keeps active file/APK transfers and live local media playback running smoothly with a live status notification.",
+              "<strong>Installed Launcher Apps Query (MAIN/LAUNCHER Intent):</strong> Used solely on-device when you open the Phone-to-TV Apps tab so you can choose an app to transfer to your TV. This list is never transmitted externally."
+            ]
+          },
+          {
+            h: "4. In-App Purchases & Subscriptions",
+            p: ["TVBridge offers a 7-day full-access free trial followed by optional TVBridge Pro upgrades (Lifetime one-time purchase or Yearly subscription). All payment transactions are processed exclusively by <strong>Google Play Billing</strong>. TVBridge never accesses or stores your credit card or billing details."]
+          },
+          {
+            h: "5. Children's Privacy",
+            p: ["TVBridge is a general utility tool not directed at children under 13 and does not knowingly collect any personal information from children."]
+          },
+          {
+            h: "6. Data Deletion & Contact",
+            p: [
+              "You can permanently delete all local profiles, transfer history, and RSA pairing keys at any time via Android Settings → Apps → TVBridge → Clear Storage, or by uninstalling the app.",
+              `If you have any questions regarding this Privacy Policy, please contact the developer at ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "tr": {
+        rtl: false,
+        title: "Gizlilik Politikası",
+        updated: "Son Güncelleme: 30 Kasım 2026",
+        sections: [
+          {
+            h: "1. Özet: Sıfır Sunucu, %100 Yerel Wi-Fi",
+            p: ["TVBridge, Android telefonunuz ile aynı yerel Wi-Fi ağındaki Android TV veya Google TV cihazınız arasında doğrudan bağlantı kurar. Uygulama kişisel verilerinizi toplamaz, reklam göstermez, üçüncü taraf takip veya analiz SDK'sı içermez ve dosyalarınızı hiçbir dış geliştirici sunucusuna göndermez."]
+          },
+          {
+            h: "2. Cihazda Yerel Olarak Saklanan Veriler",
+            p: ["Aşağıdaki veriler yalnızca telefonunuzun özel uygulama depolamasında saklanır ve ev ağınız dışına çıkmaz:"],
+            li: [
+              "<strong>Kayıtlı TV Profilleri:</strong> Yerel ağ IP adresi, ADB portu ve TV model adı.",
+              "<strong>ADB RSA Anahtar Çifti:</strong> TV'nizle güvenli eşleştirme için telefonunuzda yerel olarak üretilen şifreleme anahtarı (bulut yedeklemeden ve cihaz aktarımından hariç tutulmuştur).",
+              "<strong>Uygulama Tercihleri:</strong> Seçtiğiniz dil, açık/koyu tema ve yerel aktarım geçmişi.",
+              "<strong>Seçtiğiniz Dosyalar ve Medya:</strong> Yalnızca sizin açıkça seçtiğiniz APK, belge, fotoğraf, video veya müzik dosyaları yerel Wi-Fi üzerinden doğrudan kendi TV'nize gönderilir veya anlık akışla oynatılır."
+            ]
+          },
+          {
+            h: "3. İzinler ve Kullanım Amaçları",
+            li: [
+              "<strong>Yerel Ağ ve Wi-Fi Erişimi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Aynı ağdaki Android TV'yi bulmak, Wi-Fi ADB bağlantısı kurmak ve Anında Medya Oynat için yerel akış sunmak amacıyla kullanılır. Konum izni istenmez.",
+              "<strong>Ön Plan Veri Senkronizasyonu ve Bildirim (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Aktif dosya/APK aktarımlarının ve canlı medya oynatmasının arka planda kesintisiz devam etmesi ve ilerleme bildiriminin gösterilmesi için kullanılır.",
+              "<strong>Yüklü Başlatıcı Uygulamaları (MAIN/LAUNCHER Sorgusu):</strong> Yalnızca 'Telefondan TV'ye' sekmesinde kendi cihazınızdaki uygulamaları listelemeniz için cihaz içinde kullanılır; hiçbir dış sunucuya gönderilmez."
+            ]
+          },
+          {
+            h: "4. Uygulama İçi Satın Alımlar ve Abonelikler",
+            p: ["TVBridge, 7 günlük tam erişimli ücretsiz deneme sonrası isteğe bağlı Pro yükseltmeleri (Ömür Boyu tek seferlik lisans veya Yıllık abonelik) sunar. Tüm ödeme işlemleri tamamen <strong>Google Play Billing</strong> tarafından işlenir; kart veya ödeme bilgileriniz TVBridge tarafından görülmez ve saklanmaz."]
+          },
+          {
+            h: "5. Çocukların Gizliliği",
+            p: ["TVBridge 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz."]
+          },
+          {
+            h: "6. Veri Silme ve İletişim",
+            p: [
+              "Tüm yerel verileri (kayıtlı TV'ler, geçmiş ve RSA anahtarları) istediğiniz zaman Android Ayarlar → Uygulamalar → TVBridge → Depolamayı Temizle adımıyla veya uygulamayı kaldırarak kalıcı olarak silebilirsiniz.",
+              `Gizlilik politikamızla ilgili her türlü sorunuz için bizimle iletişime geçebilirsiniz: ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "de": {
+        rtl: false,
+        title: "Datenschutzerklärung",
+        updated: "Zuletzt aktualisiert: 30. November 2026",
+        sections: [
+          {
+            h: "1. Überblick: Keine externen Server, 100 % lokales WLAN",
+            p: ["TVBridge verbindet Ihr Android-Smartphone direkt über Ihr lokales WLAN mit Ihrem Android TV oder Google TV. Die App sammelt keine personenbezogenen Daten, zeigt keine Werbung, enthält keine Analyse- oder Tracking-SDKs und lädt niemals Dateien auf externe Server hoch."]
+          },
+          {
+            h: "2. Lokal auf Ihrem Gerät gespeicherte Daten",
+            p: ["Alle App-Daten verbleiben ausschließlich im privaten App-Speicher Ihres Smartphones:"],
+            li: [
+              "<strong>Gespeicherte TV-Profile:</strong> Lokale LAN-IP-Adresse, ADB-Port und TV-Modellname.",
+              "<strong>ADB-RSA-Schlüsselpaar:</strong> Lokal auf Ihrem Gerät zur sicheren TV-Authentifizierung erzeugt und ausdrücklich von Cloud-Backups ausgeschlossen.",
+              "<strong>App-Einstellungen:</strong> Gewählte Sprache, Dunkel-/Hell-Design und lokaler Übertragungsverlauf.",
+              "<strong>Ausgewählte Dateien & Medien:</strong> Nur ausdrücklich von Ihnen gewählte APKs, Dateien, Fotos, Videos oder Musik werden im lokalen WLAN direkt an Ihren TV übertragen oder gestreamt."
+            ]
+          },
+          {
+            h: "3. Berechtigungen und Zweck",
+            li: [
+              "<strong>Netzwerk- & WLAN-Status (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Zur TV-Erkennung im Heimnetzwerk, für Wi-Fi ADB und für das lokale Medien-Streaming. Keine Standortberechtigung erforderlich.",
+              "<strong>Vordergrund-Datensynchronisierung & Benachrichtigungen (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Hält aktive Datei-/APK-Übertragungen und die lokale Medienwiedergabe mit Live-Fortschritt stabil.",
+              "<strong>Launcher-App-Abfrage (MAIN/LAUNCHER):</strong> Wird ausschließlich lokal für den Tab 'Handy zu TV' genutzt und niemals nach außen übertragen."
+            ]
+          },
+          {
+            h: "4. In-App-Käufe & Abonnements",
+            p: ["Nach der 7-tägigen kostenlosen Testphase bietet TVBridge optionale Pro-Upgrades (Einmalkauf oder Jahresabo). Alle Zahlungen werden ausschließlich über <strong>Google Play Billing</strong> abgewickelt; Zahlungsdaten werden von TVBridge nicht eingesehen oder gespeichert."]
+          },
+          {
+            h: "5. Datenschutz von Kindern",
+            p: ["TVBridge richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von Kindern."]
+          },
+          {
+            h: "6. Datenlöschung & Kontakt",
+            p: [
+              "Sie können alle lokalen Daten jederzeit über Android-Einstellungen → Apps → TVBridge → Speicher leeren oder durch Deinstallation dauerhaft löschen.",
+              `Bei Fragen zum Datenschutz erreichen Sie den Entwickler unter ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "es": {
+        rtl: false,
+        title: "Política de Privacidad",
+        updated: "Última actualización: 30 de noviembre de 2026",
+        sections: [
+          {
+            h: "1. Resumen: Cero servidores externos, 100 % Wi-Fi local",
+            p: ["TVBridge conecta tu teléfono Android directamente a tu Android TV o Google TV a través de tu red Wi-Fi local. No recopilamos datos personales, no mostramos anuncios, no usamos SDKs de rastreo y nunca enviamos tus archivos a servidores externos."]
+          },
+          {
+            h: "2. Datos almacenados localmente en tu dispositivo",
+            p: ["Toda la información permanece exclusivamente en el almacenamiento privado de tu teléfono:"],
+            li: [
+              "<strong>Perfiles de TV guardados:</strong> Dirección IP local, puerto ADB y nombre del modelo.",
+              "<strong>Par de claves RSA ADB:</strong> Generado localmente para emparejamiento seguro con tu TV y excluido explícitamente de copias en la nube.",
+              "<strong>Preferencias de la app:</strong> Idioma seleccionado, tema claro/oscuro e historial local de transferencias.",
+              "<strong>Archivos y medios seleccionados:</strong> Solo los APK, documentos, fotos, videos o música que elijas se transfieren o reproducen en directo mediante tu Wi-Fi local."
+            ]
+          },
+          {
+            h: "3. Permisos y uso",
+            li: [
+              "<strong>Red y estado de Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Para encontrar tu Android TV en la red local, conectar vía Wi-Fi ADB y transmitir medios localmente. No se solicita ubicación.",
+              "<strong>Sincronización en primer plano y notificaciones (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Mantiene activas las transferencias y la reproducción en directo mostrando una notificación de progreso.",
+              "<strong>Consulta de apps instaladas (MAIN/LAUNCHER):</strong> Se usa solo en el dispositivo en la pestaña 'Teléfono a TV' y nunca se comparte externamente."
+            ]
+          },
+          {
+            h: "4. Compras integradas y suscripciones",
+            p: ["Tras la prueba gratuita de 7 días, las mejoras opcionales TVBridge Pro (compra única o suscripción anual) son procesadas exclusivamente por <strong>Google Play Billing</strong>. TVBridge nunca accede ni almacena datos bancarios."]
+          },
+          {
+            h: "5. Privacidad de menores",
+            p: ["TVBridge no está dirigido a menores de 13 años y no recopila intencionadamente datos personales de menores."]
+          },
+          {
+            h: "6. Eliminación de datos y contacto",
+            p: [
+              "Puedes eliminar permanentemente todos los datos locales desde Ajustes de Android → Aplicaciones → TVBridge → Borrar almacenamiento, o desinstalando la aplicación.",
+              `Para consultas de privacidad o soporte, contáctanos en ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "fr": {
+        rtl: false,
+        title: "Politique de confidentialité",
+        updated: "Dernière mise à jour : 30 novembre 2026",
+        sections: [
+          {
+            h: "1. Résumé : Zéro serveur externe, 100 % Wi-Fi local",
+            p: ["TVBridge connecte votre téléphone Android directement à votre Android TV ou Google TV sur votre réseau Wi-Fi local. L'application ne collecte aucune donnée personnelle, n'affiche aucune publicité, n'intègre aucun SDK de suivi et n'envoie jamais vos fichiers vers des serveurs externes."]
+          },
+          {
+            h: "2. Données stockées localement sur votre appareil",
+            p: ["Toutes les données restent strictement dans le stockage privé de votre téléphone :"],
+            li: [
+              "<strong>Profils TV enregistrés :</strong> Adresse IP locale, port ADB et modèle du téléviseur.",
+              "<strong>Paire de clés RSA ADB :</strong> Générée localement pour l'appairage sécurisé et exclue des sauvegardes cloud.",
+              "<strong>Préférences :</strong> Langue choisie, thème sombre/clair et historique local des transferts.",
+              "<strong>Fichiers et médias sélectionnés :</strong> Seuls les APK, fichiers, photos, vidéos ou musiques que vous choisissez sont envoyés ou diffusés localement vers votre TV."
+            ]
+          },
+          {
+            h: "3. Autorisations et finalités",
+            li: [
+              "<strong>Réseau et état Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE) :</strong> Découverte du téléviseur sur le réseau local, connexion ADB Wi-Fi et diffusion média locale. Aucune autorisation de localisation n'est demandée.",
+              "<strong>Service de premier plan et notifications (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS) :</strong> Maintient les transferts et la lecture locale sans interruption avec une notification d'état.",
+              "<strong>Liste des applications installées (MAIN/LAUNCHER) :</strong> Utilisée uniquement sur l'appareil dans l'onglet 'Mobile vers TV', jamais transmise à l'extérieur."
+            ]
+          },
+          {
+            h: "4. Achats intégrés et abonnements",
+            p: ["Après l'essai gratuit de 7 jours, les options TVBridge Pro (achat à vie ou abonnement annuel) sont traitées exclusivement par <strong>Google Play Billing</strong>. TVBridge n'accède jamais à vos données de paiement."]
+          },
+          {
+            h: "5. Confidentialité des enfants",
+            p: ["TVBridge ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée personnelle les concernant."]
+          },
+          {
+            h: "6. Suppression des données et contact",
+            p: [
+              "Vous pouvez supprimer définitivement toutes les données locales dans Paramètres Android → Applications → TVBridge → Effacer le stockage, ou en désinstallant l'application.",
+              `Pour toute question relative à la confidentialité, contactez le développeur à ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "it": {
+        rtl: false,
+        title: "Informativa sulla Privacy",
+        updated: "Ultimo aggiornamento: 30 novembre 2026",
+        sections: [
+          {
+            h: "1. Riepilogo: Zero server esterni, 100% Wi-Fi locale",
+            p: ["TVBridge collega il tuo smartphone Android direttamente ad Android TV o Google TV sulla tua rete Wi-Fi locale. L'app non raccoglie dati personali, non mostra pubblicità, non utilizza SDK di tracciamento e non carica mai file su server esterni."]
+          },
+          {
+            h: "2. Dati salvati localmente sul dispositivo",
+            p: ["Tutti i dati rimangono esclusivamente nella memoria privata del telefono:"],
+            li: [
+              "<strong>Profili TV salvati:</strong> Indirizzo IP locale, porta ADB e modello della TV.",
+              "<strong>Coppia di chiavi RSA ADB:</strong> Generata localmente per l'abbinamento sicuro con la TV ed esclusa dai backup cloud.",
+              "<strong>Preferenze dell'app:</strong> Lingua, tema scuro/chiaro e cronologia locale dei trasferimenti.",
+              "<strong>File e contenuti multimediali selezionati:</strong> Solo i file, APK, foto, video o musica che scegli vengono inviati o trasmessi sulla tua rete Wi-Fi locale."
+            ]
+          },
+          {
+            h: "3. Autorizzazioni e scopo",
+            li: [
+              "<strong>Rete e stato Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Utilizzati per rilevare la TV in LAN, collegarsi via Wi-Fi ADB e riprodurre media localmente. Nessun permesso di posizione richiesto.",
+              "<strong>Sincronizzazione in primo piano e notifiche (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Mantiene attivi i trasferimenti e lo streaming locale mostrando lo stato di avanzamento.",
+              "<strong>Elenco app installate (MAIN/LAUNCHER):</strong> Usato solo sul dispositivo nella scheda 'Da telefono a TV' e mai inviato all'esterno."
+            ]
+          },
+          {
+            h: "4. Acquisti in-app e abbonamenti",
+            p: ["Dopo la prova gratuita di 7 giorni, gli upgrade opzionali TVBridge Pro (acquisto a vita o abbonamento annuale) sono gestiti esclusivamente da <strong>Google Play Billing</strong>. TVBridge non visualizza né conserva i dati della carta."]
+          },
+          {
+            h: "5. Privacy dei minori",
+            p: ["TVBridge non è destinato ai minori di 13 anni e non raccoglie consapevolmente dati personali di minori."]
+          },
+          {
+            h: "6. Cancellazione dei dati e contatti",
+            p: [
+              "Puoi eliminare definitivamente tutti i dati locali da Impostazioni Android → App → TVBridge → Cancella dati, oppure disinstallando l'app.",
+              `Per domande o supporto sulla privacy, contatta lo sviluppatore all'indirizzo ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "pt-BR": {
+        rtl: false,
+        title: "Política de Privacidade",
+        updated: "Última atualização: 30 de novembro de 2026",
+        sections: [
+          {
+            h: "1. Resumo: Zero servidores externos, 100% Wi-Fi local",
+            p: ["O TVBridge conecta seu celular Android diretamente à sua Android TV ou Google TV pela sua rede Wi-Fi local. O aplicativo não coleta dados pessoais, não exibe anúncios, não usa SDKs de rastreamento e nunca envia seus arquivos para servidores externos."]
+          },
+          {
+            h: "2. Dados armazenados localmente no dispositivo",
+            p: ["Todas as informações permanecem exclusivamente no armazenamento privado do seu telefone:"],
+            li: [
+              "<strong>Perfis de TV salvos:</strong> Endereço IP local, porta ADB e modelo da TV.",
+              "<strong>Par de chaves RSA ADB:</strong> Gerado localmente para pareamento seguro com a TV e excluído de backups na nuvem.",
+              "<strong>Preferências do app:</strong> Idioma escolhido, tema claro/escuro e histórico local de transferências.",
+              "<strong>Arquivos e mídias selecionados:</strong> Apenas os APKs, documentos, fotos, vídeos ou músicas escolhidos por você são enviados ou transmitidos pela sua rede Wi-Fi local."
+            ]
+          },
+          {
+            h: "3. Permissões e finalidade",
+            li: [
+              "<strong>Rede e estado de Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Usados para localizar sua Android TV na rede local, conectar via Wi-Fi ADB e transmitir mídias localmente. Nenhuma permissão de localização é solicitada.",
+              "<strong>Serviço em primeiro plano e notificações (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Mantém transferências ativas e streaming local sem interrupções com notificação de progresso.",
+              "<strong>Consulta de apps instalados (MAIN/LAUNCHER):</strong> Usada apenas no dispositivo na aba 'Celular para TV' e nunca compartilhada externamente."
+            ]
+          },
+          {
+            h: "4. Compras no aplicativo e assinaturas",
+            p: ["Após o teste gratuito de 7 dias, os upgrades opcionais TVBridge Pro (licença vitalícia ou assinatura anual) são processados exclusivamente pelo <strong>Google Play Billing</strong>. O TVBridge nunca acessa ou armazena dados de pagamento."]
+          },
+          {
+            h: "5. Privacidade infantil",
+            p: ["O TVBridge não é direcionado a crianças menores de 13 anos e não coleta intencionalmente dados pessoais de crianças."]
+          },
+          {
+            h: "6. Exclusão de dados e contato",
+            p: [
+              "Você pode excluir permanentemente todos os dados locais em Configurações do Android → Apps → TVBridge → Limpar armazenamento, ou desinstalando o aplicativo.",
+              `Em caso de dúvidas sobre privacidade, entre em contato pelo e-mail ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "ru": {
+        rtl: false,
+        title: "Политика конфиденциальности",
+        updated: "Последнее обновление: 30 ноября 2026 г.",
+        sections: [
+          {
+            h: "1. Кратко: без внешних серверов, 100% локальный Wi-Fi",
+            p: ["TVBridge подключает ваш Android-смартфон напрямую к Android TV или Google TV по вашей локальной сети Wi-Fi. Приложение не собирает персональные данные, не содержит рекламы и сторонней аналитики и никогда не отправляет файлы на внешние серверы разработчика."]
+          },
+          {
+            h: "2. Данные, хранящиеся локально на устройстве",
+            p: ["Все данные хранятся исключительно в защищённом локальном хранилище приложения на вашем телефоне:"],
+            li: [
+              "<strong>Сохранённые профили ТВ:</strong> локальный IP-адрес, порт ADB и модель телевизора.",
+              "<strong>Пара ключей RSA для ADB:</strong> создаётся локально для безопасного сопряжения с ТВ и исключена из облачного резервного копирования.",
+              "<strong>Настройки приложения:</strong> выбранный язык, светлая/тёмная тема и локальная история передач.",
+              "<strong>Выбранные файлы и медиа:</strong> только те APK, документы, фото, видео и музыка, которые вы выбрали сами, передаются или воспроизводятся напрямую на ваш ТВ по локальному Wi-Fi."
+            ]
+          },
+          {
+            h: "3. Разрешения и их назначение",
+            li: [
+              "<strong>Сеть и Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> поиск Android TV в локальной сети, подключение по Wi-Fi ADB и локальная потоковая передача медиа. Доступ к геолокации не запрашивается.",
+              "<strong>Служба переднего плана и уведомления (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> обеспечивает стабильную передачу файлов/APK и локальную трансляцию с отображением прогресса.",
+              "<strong>Список установленных приложений (MAIN/LAUNCHER):</strong> используется только на устройстве для вкладки «С телефона на ТВ» и никуда не отправляется."
+            ]
+          },
+          {
+            h: "4. Встроенные покупки и подписки",
+            p: ["После 7-дневного бесплатного пробного периода доступны необязательные обновления TVBridge Pro (пожизненная лицензия или годовая подписка). Все платежи обрабатываются исключительно через <strong>Google Play Billing</strong>; платёжные данные недоступны TVBridge."]
+          },
+          {
+            h: "5. Конфиденциальность детей",
+            p: ["Приложение TVBridge не предназначено для детей младше 13 лет и сознательно не собирает данные о детях."]
+          },
+          {
+            h: "6. Удаление данных и контакты",
+            p: [
+              "Вы можете в любой момент полностью удалить все локальные данные через Настройки Android → Приложения → TVBridge → Очистить хранилище или удалив приложение.",
+              `По любым вопросам конфиденциальности свяжитесь с разработчиком: ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "ar": {
+        rtl: true,
+        title: "سياسة الخصوصية",
+        updated: "آخر تحديث: 30 نوفمبر 2026",
+        sections: [
+          {
+            h: "1. ملخص: بدون خوادم خارجية، 100% عبر الواي فاي المحلي",
+            p: ["يربط تطبيق TVBridge هاتفك الأندرويد مباشرة بجهاز Android TV أو Google TV عبر شبكة الواي فاي المنزلية فقط. لا يجمع التطبيق أي بيانات شخصية، ولا يعرض إعلانات، ولا يحتوي على أدوات تتبع، ولا يرفع ملفاتك أبداً إلى أي خادم خارجي."]
+          },
+          {
+            h: "2. البيانات المحفوظة محلياً على جهازك",
+            p: ["تبقى جميع بيانات التطبيق حصرياً داخل المساحة الخاصة للتطبيق على هاتفك ولا تغادر شبكتك المحلية:"],
+            li: [
+              "<strong>ملفات التلفاز المحفوظة:</strong> عنوان IP المحلي ومنفذ ADB واسم طراز التلفاز.",
+              "<strong>مفاتيح التشفير ADB RSA:</strong> تُنشأ محلياً على هاتفك للاقتران الآمن مع التلفاز ومستثناة صراحةً من النسخ الاحتياطي السحابي.",
+              "<strong>تفضيلات التطبيق:</strong> اللغة المختارة، الوضع الداكن أو الفاتح، وسجل النقل المحلي.",
+              "<strong>الملفات والوسائط التي تختارها:</strong> فقط ملفات APK والصور والفيديوهات والموسيقى التي تحددها بنفسك يتم إرسالها أو بثها مباشرة إلى تلفازك عبر الواي فاي المحلي."
+            ]
+          },
+          {
+            h: "3. الأذونات والغرض منها",
+            li: [
+              "<strong>الشبكة وحالة الواي فاي (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> للعثور على جهاز Android TV في شبكتك المحلية والاتصال عبر Wi-Fi ADB وتشغيل البث المحلي. لا يُطلب إذن الموقع الجغرافي.",
+              "<strong>مزامنة البيانات في المقدمة والإشعارات (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> للحفاظ على استمرارية نقل الملفات والبث المباشر مع عرض إشعار التقدم.",
+              "<strong>عرض التطبيقات المثبتة (MAIN/LAUNCHER):</strong> يُستخدم محلياً فقط في تبويب نقل التطبيقات من الهاتف إلى التلفاز ولا يُرسل لأي جهة خارجية."
+            ]
+          },
+          {
+            h: "4. المشتريات داخل التطبيق والاشتراكات",
+            p: ["يقدم TVBridge فترة تجريبية مجانية كاملة لمدة 7 أيام تليها ترقيات اختيارية لـ TVBridge Pro (شراء مدى الحياة أو اشتراك سنوي). تتم جميع عمليات الدفع حصرياً عبر <strong>Google Play Billing</strong> ولا يطّلع التطبيق على بيانات بطاقتك."]
+          },
+          {
+            h: "5. خصوصية الأطفال",
+            p: ["تطبيق TVBridge غير موجه للأطفال دون سن 13 عاماً ولا يجمع عمداً أي بيانات شخصية منهم."]
+          },
+          {
+            h: "6. حذف البيانات والتواصل",
+            p: [
+              "يمكنك حذف جميع البيانات المحلية نهائياً في أي وقت من إعدادات Android ← التطبيقات ← TVBridge ← مسح التخزين، أو بإزالة تثبيت التطبيق.",
+              `لأي استفسار حول سياسة الخصوصية، يمكنك التواصل مع المطور عبر البريد: ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "hi": {
+        rtl: false,
+        title: "गोपनीयता नीति",
+        updated: "अंतिम अपडेट: 30 नवंबर 2026",
+        sections: [
+          {
+            h: "1. सारांश: कोई बाहरी सर्वर नहीं, 100% लोकल Wi-Fi",
+            p: ["TVBridge आपके Android फ़ोन को सीधे आपके लोकल Wi-Fi नेटवर्क पर Android TV या Google TV से जोड़ता है। यह ऐप कोई व्यक्तिगत डेटा एकत्र नहीं करता, कोई विज्ञापन नहीं दिखाता, कोई ट्रैकिंग SDK नहीं रखता और आपकी फ़ाइलें कभी किसी बाहरी सर्वर पर अपलोड नहीं करता।"]
+          },
+          {
+            h: "2. आपके डिवाइस पर स्थानीय रूप से संग्रहीत डेटा",
+            p: ["सभी डेटा केवल आपके फ़ोन के निजी ऐप स्टोरेज में रहता है और आपके लोकल नेटवर्क से बाहर नहीं जाता:"],
+            li: [
+              "<strong>सहेजे गए TV प्रोफ़ाइल:</strong> लोकल LAN IP पता, ADB पोर्ट और TV मॉडल का नाम।",
+              "<strong>ADB RSA कुंजी जोड़ी:</strong> आपके TV के साथ सुरक्षित पेयरिंग के लिए स्थानीय रूप से बनाई जाती है और क्लाउड बैकअप से बाहर रखी जाती है।",
+              "<strong>ऐप प्राथमिकताएँ:</strong> चुनी गई भाषा, डार्क/लाइट थीम और लोकल ट्रांसफ़र इतिहास।",
+              "<strong>चयनित फ़ाइलें और मीडिया:</strong> केवल वे APK, फ़ाइलें, फ़ोटो, वीडियो या संगीत जिन्हें आप चुनते हैं, आपके लोकल Wi-Fi से सीधे TV पर भेजे या स्ट्रीम किए जाते हैं।"
+            ]
+          },
+          {
+            h: "3. अनुमतियाँ और उनका उद्देश्य",
+            li: [
+              "<strong>नेटवर्क और Wi-Fi स्थिति (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> लोकल नेटवर्क पर Android TV खोजने, Wi-Fi ADB से जुड़ने और लोकल मीडिया स्ट्रीमिंग के लिए। कोई लोकेशन अनुमति नहीं माँगी जाती।",
+              "<strong>फ़ोरग्राउंड डेटा सिंक व सूचनाएँ (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> फ़ाइल/APK ट्रांसफ़र और लाइव मीडिया प्लेबैक को बिना रुकावट चलाने और प्रगति सूचना दिखाने के लिए।",
+              "<strong>इंस्टॉल ऐप्स सूची (MAIN/LAUNCHER):</strong> केवल 'फ़ोन से TV' टैब के लिए डिवाइस पर उपयोग होती है और बाहर नहीं भेजी जाती।"
+            ]
+          },
+          {
+            h: "4. इन-ऐप खरीदारी और सदस्यताएँ",
+            p: ["7 दिनों के निःशुल्क ट्रायल के बाद वैकल्पिक TVBridge Pro अपग्रेड (लाइफ़टाइम या वार्षिक) पूरी तरह <strong>Google Play Billing</strong> द्वारा प्रोसेस किए जाते हैं। TVBridge कभी आपके कार्ड या भुगतान विवरण को नहीं देखता।"]
+          },
+          {
+            h: "5. बच्चों की गोपनीयता",
+            p: ["TVBridge 13 वर्ष से कम उम्र के बच्चों के लिए नहीं है और जानबूझकर बच्चों से कोई व्यक्तिगत जानकारी एकत्र नहीं करता।"]
+          },
+          {
+            h: "6. डेटा हटाना और संपर्क",
+            p: [
+              "आप Android सेटिंग्स → ऐप्स → TVBridge → स्टोरेज साफ़ करें या ऐप अनइंस्टॉल करके सभी स्थानीय डेटा स्थायी रूप से हटा सकते हैं।",
+              `गोपनीयता से जुड़े किसी भी प्रश्न के लिए डेवलपर से संपर्क करें: ${EMAIL_LINK}।`
+            ]
+          }
+        ]
+      },
+
+      "id": {
+        rtl: false,
+        title: "Kebijakan Privasi",
+        updated: "Terakhir diperbarui: 30 November 2026",
+        sections: [
+          {
+            h: "1. Ringkasan: Tanpa Server Eksternal, 100% Wi-Fi Lokal",
+            p: ["TVBridge menghubungkan ponsel Android Anda langsung ke Android TV atau Google TV melalui jaringan Wi-Fi lokal Anda sendiri. Aplikasi ini tidak mengumpulkan data pribadi, bebas iklan, tanpa SDK pelacakan, dan tidak pernah mengunggah file Anda ke server eksternal."]
+          },
+          {
+            h: "2. Data yang Disimpan Secara Lokal di Perangkat",
+            p: ["Semua data aplikasi hanya tersimpan di penyimpanan pribadi ponsel Anda dan tidak pernah keluar dari jaringan lokal:"],
+            li: [
+              "<strong>Profil TV Tersimpan:</strong> Alamat IP lokal, port ADB, dan nama model TV.",
+              "<strong>Pasangan Kunci RSA ADB:</strong> Dibuat secara lokal untuk autentikasi aman dengan TV dan dikecualikan dari pencadangan cloud.",
+              "<strong>Preferensi Aplikasi:</strong> Bahasa pilihan, tema gelap/terang, dan riwayat transfer lokal.",
+              "<strong>File & Media Pilihan Pengguna:</strong> Hanya APK, file, foto, video, atau musik yang Anda pilih yang dikirim atau diputar langsung ke TV melalui Wi-Fi lokal."
+            ]
+          },
+          {
+            h: "3. Izin dan Tujuannya",
+            li: [
+              "<strong>Jaringan & Status Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Untuk menemukan Android TV di jaringan lokal, terhubung via Wi-Fi ADB, dan menjalankan streaming lokal. Izin lokasi tidak diminta.",
+              "<strong>Sinkronisasi Latar Depan & Notifikasi (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Menjaga transfer file/APK dan pemutaran media tetap berjalan lancar dengan notifikasi status.",
+              "<strong>Daftar Aplikasi Terpasang (MAIN/LAUNCHER):</strong> Hanya digunakan secara lokal di tab 'HP ke TV' dan tidak pernah dikirim keluar."
+            ]
+          },
+          {
+            h: "4. Pembelian Dalam Aplikasi & Langganan",
+            p: ["Setelah uji coba gratis 7 hari, peningkatan opsional TVBridge Pro (pembelian seumur hidup atau langganan tahunan) diproses sepenuhnya oleh <strong>Google Play Billing</strong>. TVBridge tidak pernah melihat atau menyimpan informasi pembayaran Anda."]
+          },
+          {
+            h: "5. Privasi Anak",
+            p: ["TVBridge tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan data pribadi dari anak-anak."]
+          },
+          {
+            h: "6. Penghapusan Data & Kontak",
+            p: [
+              "Anda dapat menghapus seluruh data lokal secara permanen kapan saja melalui Setelan Android → Aplikasi → TVBridge → Hapus Penyimpanan, atau dengan mencopot pemasangan aplikasi.",
+              `Jika ada pertanyaan terkait Kebijakan Privasi ini, hubungi pengembang di ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "ja": {
+        rtl: false,
+        title: "プライバシーポリシー",
+        updated: "最終更新日：2026年11月30日",
+        sections: [
+          {
+            h: "1. 概要：外部サーバー不使用、100%ローカルWi-Fi",
+            p: ["TVBridgeは、ローカルWi-Fiネットワーク経由でAndroidスマートフォンとAndroid TV / Google TVを直接接続します。個人情報の収集、広告表示、サードパーティ製トラッキングSDKの組み込みは一切行わず、ファイルやメディアが外部サーバーへ送信されることはありません。"]
+          },
+          {
+            h: "2. 端末内にローカル保存されるデータ",
+            p: ["以下のデータはすべて端末内のプライベート領域にのみ保存され、ホームネットワーク外へ出ることはありません："],
+            li: [
+              "<strong>保存済みTVプロファイル：</strong>ローカルIPアドレス、ADBポート番号、TV機種名。",
+              "<strong>ADB RSA鍵ペア：</strong>TVとの安全なペアリング用に端末内で生成され、クラウドバックアップから明示的に除外されています。",
+              "<strong>アプリ設定：</strong>選択言語、ダーク/ライトテーマ、ローカル転送履歴。",
+              "<strong>選択されたファイル・メディア：</strong>ユーザーが明示的に選んだAPK・ファイル・写真・動画・音楽のみがローカルWi-Fi経由で直接TVへ転送・再生されます。"
+            ]
+          },
+          {
+            h: "3. 権限と利用目的",
+            li: [
+              "<strong>ネットワークおよびWi-Fi状態（INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE）：</strong>同一LAN上のAndroid TV検出、Wi-Fi ADB接続、即時メディア再生のローカル配信に使用します。位置情報権限は要求しません。",
+              "<strong>フォアグラウンドデータ同期および通知（FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS）：</strong>ファイル/APK転送およびローカル再生を中断せずに継続し、進行通知を表示するために使用します。",
+              "<strong>インストール済みランチャーアプリ照会（MAIN/LAUNCHER）：</strong>「スマホからTVへ」タブで端末内アプリを表示する目的のみに使用し、外部へ送信することはありません。"
+            ]
+          },
+          {
+            h: "4. アプリ内課金およびサブスクリプション",
+            p: ["7日間の無料体験後、任意のTVBridge Proアップグレード（買い切りライセンスまたは年額プラン）はすべて<strong>Google Play Billing</strong>を通じて安全に処理されます。TVBridgeがカード情報等を取得・保存することはありません。"]
+          },
+          {
+            h: "5. お子様のプライバシー",
+            p: ["TVBridgeは13歳未満のお子様を対象としたアプリではなく、故意にお子様の個人情報を収集することはありません。"]
+          },
+          {
+            h: "6. データ削除およびお問い合わせ",
+            p: [
+              "Androidの設定 → アプリ → TVBridge → ストレージを消去、またはアプリのアンインストールにより、すべてのローカルデータをいつでも完全に削除できます。",
+              `本プライバシーポリシーに関するお問い合わせは ${EMAIL_LINK} までご連絡ください。`
+            ]
+          }
+        ]
+      },
+
+      "ko": {
+        rtl: false,
+        title: "개인정보 처리방침",
+        updated: "최종 업데이트: 2026년 11월 30일",
+        sections: [
+          {
+            h: "1. 요약: 외부 서버 없음, 100% 로컬 Wi-Fi",
+            p: ["TVBridge는 로컬 Wi-Fi 네트워크를 통해 Android 스마트폰과 Android TV / Google TV를 직접 연결합니다. 개인정보를 수집하지 않으며 광고나 타사 추적 SDK를 포함하지 않고, 파일이나 기기 정보를 외부 서버로 전송하지 않습니다."]
+          },
+          {
+            h: "2. 기기에 로컬 저장되는 데이터",
+            p: ["모든 앱 데이터는 휴대폰의 비공개 앱 저장소에만 보관되며 로컬 네트워크 밖으로 나가지 않습니다:"],
+            li: [
+              "<strong>저장된 TV 프로필:</strong> 로컬 LAN IP 주소, ADB 포트 및 TV 모델명.",
+              "<strong>ADB RSA 키 쌍:</strong> TV와의 안전한 인증을 위해 기기 내에서 생성되며 클라우드 백업에서 명시적으로 제외됩니다.",
+              "<strong>앱 환경설정:</strong> 선택한 언어, 다크/라이트 테마 및 로컬 전송 기록.",
+              "<strong>사용자가 선택한 파일 및 미디어:</strong> 사용자가 직접 선택한 APK, 파일, 사진, 동영상, 음악만 로컬 Wi-Fi로 TV에 전송되거나 스트리밍됩니다."
+            ]
+          },
+          {
+            h: "3. 권한 및 사용 목적",
+            li: [
+              "<strong>네트워크 및 Wi-Fi 상태 (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> 로컬 네트워크의 Android TV 검색, Wi-Fi ADB 연결 및 즉시 미디어 재생을 위해 사용됩니다. 위치 권한은 요청하지 않습니다.",
+              "<strong>포그라운드 데이터 동기화 및 알림 (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> 파일/APK 전송 및 실시간 미디어 재생이 중단되지 않도록 유지하고 진행 상태 알림을 표시합니다.",
+              "<strong>설치된 런처 앱 조회 (MAIN/LAUNCHER):</strong> '폰에서 TV로' 탭에서 기기 내 앱 목록을 표시하기 위해서만 사용되며 외부로 전송되지 않습니다."
+            ]
+          },
+          {
+            h: "4. 인앱 결제 및 구독",
+            p: ["7일 무료 체험 이후 선택적인 TVBridge Pro 업그레이드(평생 이용권 또는 연간 구독)는 전적으로 <strong>Google Play Billing</strong>을 통해 처리됩니다. TVBridge는 결제 카드 정보를 열람하거나 저장하지 않습니다."]
+          },
+          {
+            h: "5. 아동 개인정보 보호",
+            p: ["TVBridge는 만 13세 미만 아동을 대상으로 하지 않으며 의도적으로 아동의 개인정보를 수집하지 않습니다."]
+          },
+          {
+            h: "6. 데이터 삭제 및 문의",
+            p: [
+              "Android 설정 → 앱 → TVBridge → 저장공간 삭제 또는 앱 삭제를 통해 언제든지 모든 로컬 데이터를 영구적으로 삭제할 수 있습니다.",
+              `개인정보 처리방침 관련 문의는 개발자 이메일(${EMAIL_LINK})로 연락해 주세요.`
+            ]
+          }
+        ]
+      },
+
+      "zh-CN": {
+        rtl: false,
+        title: "隐私政策",
+        updated: "最后更新：2026年11月30日",
+        sections: [
+          {
+            h: "1. 摘要：零外部服务器，100% 本地局域网 Wi-Fi",
+            p: ["TVBridge 仅通过您的家庭本地 Wi-Fi 将 Android 手机直接连接到 Android TV 或 Google TV。本应用不收集任何个人数据，无广告，不集成第三方统计或追踪 SDK，也绝不会将您的文件或设备信息上传至外部服务器。"]
+          },
+          {
+            h: "2. 仅存储在设备本地的数据",
+            p: ["所有数据均仅保存在您手机的私有应用存储空间内，绝不离开您的本地网络："],
+            li: [
+              "<strong>已保存的电视配置：</strong>局域网 IP 地址、ADB 端口和电视型号名称。",
+              "<strong>ADB RSA 密钥对：</strong>在本地生成用于与电视安全配对，已明确排除在云端备份和设备迁移之外。",
+              "<strong>应用偏好设置：</strong>所选语言、深色/浅色主题及本地传输记录。",
+              "<strong>用户主动选择的文件和媒体：</strong>仅您明确选择的 APK、文件、照片、视频或音乐会通过本地 Wi-Fi 直接发送或串流至您的电视。"
+            ]
+          },
+          {
+            h: "3. 权限及用途说明",
+            li: [
+              "<strong>网络与 Wi-Fi 状态（INTERNET、ACCESS_NETWORK_STATE、ACCESS_WIFI_STATE）：</strong>用于在本地局域网发现 Android TV、建立 Wi-Fi ADB 连接以及提供本地即时媒体串流。不请求位置权限。",
+              "<strong>前台数据同步与通知（FOREGROUND_SERVICE_DATA_SYNC、POST_NOTIFICATIONS）：</strong>确保文件/APK 传输和实时媒体投屏在后台稳定运行，并显示实时进度通知。",
+              "<strong>已安装启动器应用查询（MAIN/LAUNCHER）：</strong>仅用于“手机应用传电视”界面本地展示您的应用列表，绝不对外传输。"
+            ]
+          },
+          {
+            h: "4. 应用内购买与订阅",
+            p: ["7 天全功能免费试用结束后，可选的 TVBridge Pro 升级（终身买断或按年订阅）完全由 <strong>Google Play Billing</strong> 安全处理。TVBridge 不会访问或存储您的任何支付卡信息。"]
+          },
+          {
+            h: "5. 儿童隐私",
+            p: ["TVBridge 不面向 13 岁以下儿童，也不会有意收集儿童的任何个人信息。"]
+          },
+          {
+            h: "6. 数据删除与联系方式",
+            p: [
+              "您随时可通过 Android 设置 → 应用 → TVBridge → 清除存储空间，或直接卸载应用来永久删除全部本地数据。",
+              `如对本隐私政策有任何疑问，请通过邮件联系开发者：${EMAIL_LINK}。`
+            ]
+          }
+        ]
+      },
+
+      "pl": {
+        rtl: false,
+        title: "Polityka prywatności",
+        updated: "Ostatnia aktualizacja: 30 listopada 2026",
+        sections: [
+          {
+            h: "1. Podsumowanie: Zero zewnętrznych serwerów, 100% lokalne Wi-Fi",
+            p: ["TVBridge łączy telefon z Androidem bezpośrednio z Android TV lub Google TV w Twojej lokalnej sieci Wi-Fi. Aplikacja nie zbiera danych osobowych, nie wyświetla reklam, nie zawiera SDK śledzących i nigdy nie wysyła plików na zewnętrzne serwery."]
+          },
+          {
+            h: "2. Dane przechowywane lokalnie na urządzeniu",
+            p: ["Wszystkie dane pozostają wyłącznie w prywatnej pamięci aplikacji na Twoim telefonie:"],
+            li: [
+              "<strong>Zapisane profile TV:</strong> lokalny adres IP, port ADB i nazwa modelu TV.",
+              "<strong>Para kluczy RSA ADB:</strong> generowana lokalnie do bezpiecznego parowania z TV i wyłączona z kopii w chmurze.",
+              "<strong>Preferencje aplikacji:</strong> wybrany język, motyw ciemny/jasny oraz lokalna historia transferów.",
+              "<strong>Wybrane pliki i multimedia:</strong> wyłącznie wybrane przez Ciebie pakiety APK, pliki, zdjęcia, filmy lub muzyka są przesyłane albo odtwarzane lokalnie przez Wi-Fi."
+            ]
+          },
+          {
+            h: "3. Uprawnienia i cel użycia",
+            li: [
+              "<strong>Sieć i stan Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> wykrywanie Android TV w sieci LAN, połączenie Wi-Fi ADB i lokalne strumieniowanie mediów. Uprawnienie lokalizacji nie jest wymagane.",
+              "<strong>Synchronizacja w tle i powiadomienia (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> utrzymuje aktywne transfery oraz lokalne odtwarzanie z widocznym powiadomieniem o postępie.",
+              "<strong>Lista zainstalowanych aplikacji (MAIN/LAUNCHER):</strong> używana wyłącznie lokalnie w zakładce 'Z telefonu na TV', nigdy nie jest wysyłana na zewnątrz."
+            ]
+          },
+          {
+            h: "4. Zakupy w aplikacji i subskrypcje",
+            p: ["Po 7-dniowym bezpłatnym okresie próbnym opcjonalne pakiety TVBridge Pro (licencja dożywotnia lub subskrypcja roczna) są obsługiwane wyłącznie przez <strong>Google Play Billing</strong>. TVBridge nie ma dostępu do danych płatniczych."]
+          },
+          {
+            h: "5. Prywatność dzieci",
+            p: ["TVBridge nie jest skierowany do dzieci poniżej 13 roku życia i świadomie nie gromadzi ich danych osobowych."]
+          },
+          {
+            h: "6. Usuwanie danych i kontakt",
+            p: [
+              "Wszystkie lokalne dane możesz trwale usunąć w dowolnym momencie w Ustawieniach Androida → Aplikacje → TVBridge → Wyczyść pamięć lub odinstalowując aplikację.",
+              `W razie pytań dotyczących prywatności skontaktuj się z deweloperem pod adresem ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      },
+
+      "nl": {
+        rtl: false,
+        title: "Privacybeleid",
+        updated: "Laatst bijgewerkt: 30 november 2026",
+        sections: [
+          {
+            h: "1. Samenvatting: Geen externe servers, 100% lokaal Wi-Fi",
+            p: ["TVBridge verbindt je Android-telefoon rechtstreeks met je Android TV of Google TV via je eigen lokale Wi-Fi-netwerk. De app verzamelt geen persoonsgegevens, toont geen advertenties, gebruikt geen tracking-SDK's en uploadt nooit bestanden naar externe servers."]
+          },
+          {
+            h: "2. Lokaal opgeslagen gegevens op je apparaat",
+            p: ["Alle app-gegevens blijven uitsluitend in de privé-opslag van je telefoon:"],
+            li: [
+              "<strong>Opgeslagen TV-profielen:</strong> Lokaal LAN-IP-adres, ADB-poort en TV-modelnaam.",
+              "<strong>ADB RSA-sleutelpaar:</strong> Lokaal aangemaakt voor veilige koppeling met je TV en uitgesloten van cloudback-ups.",
+              "<strong>App-voorkeuren:</strong> Gekozen taal, donker/licht thema en lokale overdrachtsgeschiedenis.",
+              "<strong>Geselecteerde bestanden & media:</strong> Alleen door jou gekozen APK's, bestanden, foto's, video's of muziek worden via lokaal Wi-Fi naar je TV verzonden of gestreamd."
+            ]
+          },
+          {
+            h: "3. Machtigingen en doel",
+            li: [
+              "<strong>Netwerk- en Wi-Fi-status (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Voor het vinden van Android TV op het lokale netwerk, Wi-Fi ADB-verbinding en lokale mediastreaming. Er wordt geen locatiemachtiging gevraagd.",
+              "<strong>Voorgrondsynchronisatie & meldingen (FOREGROUND_SERVICE_DATA_SYNC, POST_NOTIFICATIONS):</strong> Houdt actieve bestandsoverdrachten en lokale weergave stabiel met een voortgangsmelding.",
+              "<strong>Geïnstalleerde launcher-apps (MAIN/LAUNCHER):</strong> Uitsluitend lokaal gebruikt voor het tabblad 'Telefoon naar TV' en nooit extern verzonden."
+            ]
+          },
+          {
+            h: "4. In-app aankopen & abonnementen",
+            p: ["Na de gratis proefperiode van 7 dagen worden optionele TVBridge Pro-upgrades (eenmalige aankoop of jaarabonnement) uitsluitend verwerkt via <strong>Google Play Billing</strong>. TVBridge heeft geen toegang tot betaalgegevens."]
+          },
+          {
+            h: "5. Privacy van kinderen",
+            p: ["TVBridge is niet gericht op kinderen jonger dan 13 jaar en verzamelt niet bewust persoonsgegevens van kinderen."]
+          },
+          {
+            h: "6. Gegevens verwijderen & contact",
+            p: [
+              "Je kunt alle lokale gegevens op elk moment definitief verwijderen via Android-instellingen → Apps → TVBridge → Opslag wissen, of door de app te verwijderen.",
+              `Neem voor vragen over dit privacybeleid contact op via ${EMAIL_LINK}.`
+            ]
+          }
+        ]
+      }
+    };
+
+    function resolveInitialLang() {
+      const urlLang = new URLSearchParams(window.location.search).get("lang");
+      const candidates = [urlLang, navigator.language, ...(navigator.languages || [])].filter(Boolean);
+      for (const raw of candidates) {
+        const lower = raw.toLowerCase();
+        if (POLICIES[raw]) return raw;
+        if (lower.startsWith("pt")) return "pt-BR";
+        if (lower.startsWith("zh")) return "zh-CN";
+        const base = lower.split("-")[0];
+        if (base === "in") return "id";
+        if (POLICIES[base]) return base;
+      }
+      return "en";
+    }
+
+    function renderLanguage(code) {
+      const data = POLICIES[code] || POLICIES["en"];
+      document.documentElement.lang = code;
+      document.documentElement.dir = data.rtl ? "rtl" : "ltr";
+      document.title = `TVBridge — ${data.title}`;
+      document.getElementById("pageTitle").textContent = data.title;
+      document.getElementById("updatedBadge").textContent = data.updated;
+      document.getElementById("langSelect").value = code;
+
+      const main = document.getElementById("policyContent");
+      main.innerHTML = data.sections.map((sec) => {
+        const paragraphs = (sec.p || []).map((t) => `<p>${t}</p>`).join("");
+        const list = sec.li ? `<ul>${sec.li.map((item) => `<li>${item}</li>`).join("")}</ul>` : "";
+        return `<section class="card"><h2>${sec.h}</h2>${paragraphs}${list}</section>`;
+      }).join("");
+    }
+
+    // Theme toggle (defaults to Dark matching TVBridge, honors system light preference)
+    const htmlEl = document.documentElement;
+    const themeBtn = document.getElementById("themeToggle");
+    const themeIcon = document.getElementById("themeIcon");
+
+    function applyTheme(mode) {
+      htmlEl.setAttribute("data-theme", mode);
+      themeIcon.textContent = mode === "light" ? "🌙" : "☀️";
+    }
+
+    const prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+    applyTheme(prefersLight ? "light" : "dark");
+
+    themeBtn.addEventListener("click", () => {
+      const next = htmlEl.getAttribute("data-theme") === "light" ? "dark" : "light";
+      applyTheme(next);
+    });
+
+    document.getElementById("langSelect").addEventListener("change", (e) => {
+      const next = e.target.value;
+      renderLanguage(next);
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", next);
+        window.history.replaceState({}, "", url.toString());
+      } catch (_) {}
+    });
+
+    renderLanguage(resolveInitialLang());
+  </script>
+</body>
+</html>
